@@ -1,0 +1,200 @@
+city_name,iata_code,country,region,latitude,longitude,name_zh
+Abu Dhabi,AUH,UAE,Middle East & Africa,24.45,54.37,阿布扎比
+Accra,ACC,Ghana,Middle East & Africa,5.60,-0.19,阿克拉
+Addis Ababa,ADD,Ethiopia,Middle East & Africa,9.01,38.75,亚的斯亚贝巴
+Adelaide,ADL,Australia,Oceania,-34.93,138.60,阿德莱德
+Algiers,ALG,Algeria,Middle East & Africa,36.75,3.06,阿尔及尔
+Almaty,ALA,Kazakhstan,Asia,43.24,76.89,阿拉木图
+Amman,AMM,Jordan,Middle East & Africa,31.95,35.93,安曼
+Amsterdam,AMS,Netherlands,Europe,52.37,4.90,阿姆斯特丹
+Anchorage,ANC,United States,Americas,61.22,-149.90,安克雷奇
+Athens,ATH,Greece,Europe,37.98,23.73,雅典
+Atlanta,ATL,United States,Americas,33.75,-84.39,亚特兰大
+Auckland,AKL,New Zealand,Oceania,-36.85,174.76,奥克兰
+Austin,AUS,United States,Americas,30.27,-97.74,奥斯汀
+Baku,GYD,Azerbaijan,Asia,40.41,49.87,巴库
+Bali,DPS,Indonesia,Asia,-8.65,115.19,巴厘岛
+Bangkok,BKK,Thailand,Asia,13.75,100.50,曼谷
+Barcelona,BCN,Spain,Europe,41.39,2.17,巴塞罗那
+Beijing,PEK,China,Asia,39.90,116.41,北京
+Beirut,BEY,Lebanon,Middle East & Africa,33.89,35.50,贝鲁特
+Belgrade,BEG,Serbia,Europe,44.82,20.46,贝尔格莱德
+Bengaluru,BLR,India,Asia,12.97,77.59,班加罗尔
+Berlin,BER,Germany,Europe,52.52,13.41,柏林
+Bogotá,BOG,Colombia,Americas,4.71,-74.07,波哥大
+Boston,BOS,United States,Americas,42.36,-71.06,波士顿
+Brisbane,BNE,Australia,Oceania,-27.47,153.03,布里斯班
+Brussels,BRU,Belgium,Europe,50.85,4.35,布鲁塞尔
+Bucharest,OTP,Romania,Europe,44.43,26.10,布加勒斯特
+Budapest,BUD,Hungary,Europe,47.50,19.04,布达佩斯
+Buenos Aires,EZE,Argentina,Americas,-34.60,-58.38,布宜诺斯艾利斯
+Busan,PUS,South Korea,Asia,35.18,129.08,釜山
+Cairo,CAI,Egypt,Middle East & Africa,30.04,31.24,开罗
+Calgary,YYC,Canada,Americas,51.05,-114.07,卡尔加里
+Canberra,CBR,Australia,Oceania,-35.28,149.13,堪培拉
+Cancun,CUN,Mexico,Americas,21.16,-86.85,坎昆
+Cape Town,CPT,South Africa,Middle East & Africa,-33.92,18.42,开普敦
+Casablanca,CMN,Morocco,Middle East & Africa,33.57,-7.59,卡萨布兰卡
+Cebu,CEB,Philippines,Asia,10.32,123.89,宿务
+Chengdu,TFU,China,Asia,30.57,104.07,成都
+Chennai,MAA,India,Asia,13.08,80.27,金奈
+Chiang Mai,CNX,Thailand,Asia,18.79,98.98,清迈
+Chicago,ORD,United States,Americas,41.88,-87.63,芝加哥
+Chongqing,CKG,China,Asia,29.56,106.55,重庆
+Christchurch,CHC,New Zealand,Oceania,-43.53,172.64,基督城
+Colombo,CMB,Sri Lanka,Asia,6.93,79.86,科伦坡
+Copenhagen,CPH,Denmark,Europe,55.68,12.57,哥本哈根
+Cusco,CUZ,Peru,Americas,-13.53,-71.97,库斯科
+Da Nang,DAD,Vietnam,Asia,16.05,108.20,岘港
+Dakar,DKR,Senegal,Middle East & Africa,14.72,-17.45,达喀尔
+Dallas,DFW,United States,Americas,32.78,-96.80,达拉斯
+Delhi,DEL,India,Asia,28.61,77.21,德里
+Denver,DEN,United States,Americas,39.74,-104.99,丹佛
+Detroit,DTW,United States,Americas,42.33,-83.05,底特律
+Dhaka,DAC,Bangladesh,Asia,23.81,90.41,达卡
+Doha,DOH,Qatar,Middle East & Africa,25.29,51.53,多哈
+Dubai,DXB,UAE,Middle East & Africa,25.20,55.27,迪拜
+Dublin,DUB,Ireland,Europe,53.35,-6.26,都柏林
+Edinburgh,EDI,United Kingdom,Europe,55.95,-3.19,爱丁堡
+Florence,FLR,Italy,Europe,43.77,11.25,佛罗伦萨
+Frankfurt,FRA,Germany,Europe,50.11,8.68,法兰克福
+Fukuoka,FUK,Japan,Asia,33.59,130.40,福冈
+Geneva,GVA,Switzerland,Europe,46.20,6.14,日内瓦
+Goa,GOI,India,Asia,15.49,73.83,果阿
+Guadalajara,GDL,Mexico,Americas,20.66,-103.35,瓜达拉哈拉
+Guangzhou,CAN,China,Asia,23.13,113.26,广州
+Hamburg,HAM,Germany,Europe,53.55,9.99,汉堡
+Hangzhou,HGH,China,Asia,30.27,120.16,杭州
+Hanoi,HAN,Vietnam,Asia,21.03,105.83,河内
+Harbin,HRB,China,Asia,45.75,126.64,哈尔滨
+Havana,HAV,Cuba,Americas,23.11,-82.36,哈瓦那
+Helsinki,HEL,Finland,Europe,60.17,24.94,赫尔辛基
+Ho Chi Minh City,SGN,Vietnam,Asia,10.82,106.63,胡志明市
+Hong Kong,HKG,China,Asia,22.32,114.17,香港
+Honolulu,HNL,United States,Americas,21.31,-157.86,檀香山
+Houston,IAH,United States,Americas,29.76,-95.37,休斯敦
+Hyderabad,HYD,India,Asia,17.39,78.49,海得拉巴
+Islamabad,ISB,Pakistan,Asia,33.68,73.05,伊斯兰堡
+Istanbul,IST,Turkey,Europe,41.01,28.98,伊斯坦布尔
+Jaipur,JAI,India,Asia,26.91,75.79,斋浦尔
+Jakarta,CGK,Indonesia,Asia,-6.21,106.85,雅加达
+Jeddah,JED,Saudi Arabia,Middle East & Africa,21.49,39.17,吉达
+Jeju,CJU,South Korea,Asia,33.50,126.53,济州
+Johannesburg,JNB,South Africa,Middle East & Africa,-26.20,28.05,约翰内斯堡
+Kaohsiung,KHH,Taiwan,Asia,22.63,120.30,高雄
+Karachi,KHI,Pakistan,Asia,24.86,67.01,卡拉奇
+Kathmandu,KTM,Nepal,Asia,27.72,85.32,加德满都
+Kigali,KGL,Rwanda,Middle East & Africa,-1.94,30.06,基加利
+Kolkata,CCU,India,Asia,22.57,88.36,加尔各答
+Krakow,KRK,Poland,Europe,50.06,19.94,克拉科夫
+Kuala Lumpur,KUL,Malaysia,Asia,3.14,101.69,吉隆坡
+Kunming,KMG,China,Asia,25.04,102.71,昆明
+Kuwait City,KWI,Kuwait,Middle East & Africa,29.38,47.98,科威特城
+La Paz,LPB,Bolivia,Americas,-16.50,-68.15,拉巴斯
+Lagos,LOS,Nigeria,Middle East & Africa,6.52,3.38,拉各斯
+Lahore,LHE,Pakistan,Asia,31.52,74.36,拉合尔
+Las Vegas,LAS,United States,Americas,36.17,-115.14,拉斯维加斯
+Lima,LIM,Peru,Americas,-12.05,-77.04,利马
+Lisbon,LIS,Portugal,Europe,38.72,-9.14,里斯本
+London,LHR,United Kingdom,Europe,51.51,-0.13,伦敦
+Los Angeles,LAX,United States,Americas,34.05,-118.24,洛杉矶
+Lyon,LYS,France,Europe,45.76,4.84,里昂
+Macau,MFM,China,Asia,22.20,113.54,澳门
+Madrid,MAD,Spain,Europe,40.42,-3.70,马德里
+Malé,MLE,Maldives,Asia,4.18,73.51,马累
+Manchester,MAN,United Kingdom,Europe,53.48,-2.24,曼彻斯特
+Manila,MNL,Philippines,Asia,14.60,120.98,马尼拉
+Marrakech,RAK,Morocco,Middle East & Africa,31.63,-7.98,马拉喀什
+Marseille,MRS,France,Europe,43.30,5.37,马赛
+Mauritius,MRU,Mauritius,Middle East & Africa,-20.16,57.55,毛里求斯
+Medellín,MDE,Colombia,Americas,6.24,-75.56,麦德林
+Melbourne,MEL,Australia,Oceania,-37.81,144.96,墨尔本
+Mexico City,MEX,Mexico,Americas,19.43,-99.13,墨西哥城
+Miami,MIA,United States,Americas,25.76,-80.19,迈阿密
+Milan,MXP,Italy,Europe,45.46,9.19,米兰
+Minneapolis,MSP,United States,Americas,44.98,-93.27,明尼阿波利斯
+Monterrey,MTY,Mexico,Americas,25.69,-100.32,蒙特雷
+Montevideo,MVD,Uruguay,Americas,-34.90,-56.16,蒙得维的亚
+Montreal,YUL,Canada,Americas,45.50,-73.57,蒙特利尔
+Moscow,SVO,Russia,Europe,55.75,37.62,莫斯科
+Mumbai,BOM,India,Asia,19.08,72.88,孟买
+Munich,MUC,Germany,Europe,48.14,11.58,慕尼黑
+Muscat,MCT,Oman,Middle East & Africa,23.59,58.41,马斯喀特
+Nadi,NAN,Fiji,Oceania,-17.77,177.44,楠迪
+Nagoya,NGO,Japan,Asia,35.18,136.91,名古屋
+Nairobi,NBO,Kenya,Middle East & Africa,-1.29,36.82,内罗毕
+Nanjing,NKG,China,Asia,32.06,118.80,南京
+Naples,NAP,Italy,Europe,40.85,14.27,那不勒斯
+Nashville,BNA,United States,Americas,36.16,-86.78,纳什维尔
+New Orleans,MSY,United States,Americas,29.95,-90.07,新奥尔良
+New York,JFK,United States,Americas,40.71,-74.01,纽约
+Nice,NCE,France,Europe,43.71,7.26,尼斯
+Okinawa,OKA,Japan,Asia,26.21,127.68,冲绳
+Orlando,MCO,United States,Americas,28.54,-81.38,奥兰多
+Osaka,KIX,Japan,Asia,34.69,135.50,大阪
+Oslo,OSL,Norway,Europe,59.91,10.75,奥斯陆
+Ottawa,YOW,Canada,Americas,45.42,-75.70,渥太华
+Panama City,PTY,Panama,Americas,8.98,-79.52,巴拿马城
+Paris,CDG,France,Europe,48.86,2.35,巴黎
+Perth,PER,Australia,Oceania,-31.95,115.86,珀斯
+Philadelphia,PHL,United States,Americas,39.95,-75.17,费城
+Phnom Penh,PNH,Cambodia,Asia,11.56,104.92,金边
+Phoenix,PHX,United States,Americas,33.45,-112.07,菲尼克斯
+Phuket,HKT,Thailand,Asia,7.88,98.39,普吉岛
+Portland,PDX,United States,Americas,45.52,-122.68,波特兰
+Porto,OPO,Portugal,Europe,41.16,-8.63,波尔图
+Prague,PRG,Czechia,Europe,50.08,14.44,布拉格
+Qingdao,TAO,China,Asia,36.07,120.38,青岛
+Queenstown,ZQN,New Zealand,Oceania,-45.03,168.66,皇后镇
+Quito,UIO,Ecuador,Americas,-0.18,-78.47,基多
+Rabat,RBA,Morocco,Middle East & Africa,34.02,-6.84,拉巴特
+Reykjavik,KEF,Iceland,Europe,64.15,-21.94,雷克雅未克
+Riga,RIX,Latvia,Europe,56.95,24.11,里加
+Rio de Janeiro,GIG,Brazil,Americas,-22.91,-43.17,里约热内卢
+Riyadh,RUH,Saudi Arabia,Middle East & Africa,24.71,46.68,利雅得
+Rome,FCO,Italy,Europe,41.90,12.50,罗马
+Salt Lake City,SLC,United States,Americas,40.76,-111.89,盐湖城
+San Diego,SAN,United States,Americas,32.72,-117.16,圣迭戈
+San Francisco,SFO,United States,Americas,37.77,-122.42,旧金山
+San José,SJO,Costa Rica,Americas,9.93,-84.09,圣何塞
+San Juan,SJU,Puerto Rico,Americas,18.47,-66.11,圣胡安
+Santiago,SCL,Chile,Americas,-33.45,-70.67,圣地亚哥
+Santorini,JTR,Greece,Europe,36.39,25.46,圣托里尼
+São Paulo,GRU,Brazil,Americas,-23.55,-46.63,圣保罗
+Sapporo,CTS,Japan,Asia,43.06,141.35,札幌
+Seattle,SEA,United States,Americas,47.61,-122.33,西雅图
+Seoul,ICN,South Korea,Asia,37.57,126.98,首尔
+Seville,SVQ,Spain,Europe,37.39,-5.98,塞维利亚
+Shanghai,PVG,China,Asia,31.23,121.47,上海
+Shenzhen,SZX,China,Asia,22.54,114.06,深圳
+Singapore,SIN,Singapore,Asia,1.35,103.82,新加坡
+Sofia,SOF,Bulgaria,Europe,42.70,23.32,索非亚
+Stockholm,ARN,Sweden,Europe,59.33,18.07,斯德哥尔摩
+Surabaya,SUB,Indonesia,Asia,-7.25,112.75,泗水
+Sydney,SYD,Australia,Oceania,-33.87,151.21,悉尼
+Tahiti,PPT,French Polynesia,Oceania,-17.53,-149.57,大溪地
+Taipei,TPE,Taiwan,Asia,25.03,121.56,台北
+Tallinn,TLL,Estonia,Europe,59.44,24.75,塔林
+Tashkent,TAS,Uzbekistan,Asia,41.30,69.24,塔什干
+Tbilisi,TBS,Georgia,Asia,41.72,44.78,第比利斯
+Tel Aviv,TLV,Israel,Middle East & Africa,32.09,34.78,特拉维夫
+Tianjin,TSN,China,Asia,39.08,117.20,天津
+Tokyo,NRT,Japan,Asia,35.68,139.69,东京
+Toronto,YYZ,Canada,Americas,43.65,-79.38,多伦多
+Tunis,TUN,Tunisia,Middle East & Africa,36.81,10.18,突尼斯
+Urumqi,URC,China,Asia,43.83,87.62,乌鲁木齐
+Vancouver,YVR,Canada,Americas,49.28,-123.12,温哥华
+Venice,VCE,Italy,Europe,45.44,12.32,威尼斯
+Vienna,VIE,Austria,Europe,48.21,16.37,维也纳
+Vilnius,VNO,Lithuania,Europe,54.69,25.28,维尔纽斯
+Warsaw,WAW,Poland,Europe,52.23,21.01,华沙
+Washington,IAD,United States,Americas,38.91,-77.04,华盛顿
+Wellington,WLG,New Zealand,Oceania,-41.29,174.78,惠灵顿
+Wuhan,WUH,China,Asia,30.59,114.30,武汉
+Xi'an,XIY,China,Asia,34.34,108.94,西安
+Xiamen,XMN,China,Asia,24.48,118.09,厦门
+Yangon,RGN,Myanmar,Asia,16.87,96.16,仰光
+Yerevan,EVN,Armenia,Asia,40.18,44.51,埃里温
+Zagreb,ZAG,Croatia,Europe,45.81,15.98,萨格勒布
+Zanzibar,ZNZ,Tanzania,Middle East & Africa,-6.17,39.19,桑给巴尔
+Zurich,ZRH,Switzerland,Europe,47.38,8.54,苏黎世
